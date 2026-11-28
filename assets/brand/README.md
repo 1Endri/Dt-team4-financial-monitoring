@@ -10,12 +10,11 @@ Official brand assets for **FAUnance** — Intelligent Financial Monitoring for 
 
 ```
 assets/brand/
-├── FAUnance/           → Team project logos (use these in slides, UI, paper)
+├── FAUnance/           → Team project logos (use in slides, UI, paper)
 ├── templates/          → Official FAU WiSo 16:9 PowerPoint master template
 └── FAU_Official/
     ├── WiSo/           → Official FAU School of Business, Economics and Society (WiSo) logos
-    ├── ReWi/           → FAU ReWi faculty-level lockups
-    └── (root)          → FAU wordmarks, WiSo lockup, Wi1 chair logos
+    └── (root)          → FAU vector wordmark, white wordmark, Wi1 chair lockup
 ```
 
 ---
@@ -24,35 +23,22 @@ assets/brand/
 
 | File | Usage |
 |:---|:---|
-| `FAUnance_Logo_v2_Horizontal_1600px.png` | **PRIMARY** — slide headers, presentation title, navigation bars |
-| `FAUnance_Logo_v2_Icon_500px.png` | App icon, favicon, square badge, corner watermark |
-| `FAUnance_Logo_Horizontal_transparent.png` | Previous logo version — horizontal, transparent |
-| `FAUnance_Logo_Vertical_transparent.png` | Previous logo version — vertical, transparent |
-| `FAUnance_Logo_Horizontal_dashboard_matched.png` | Matched to dashboard color palette |
-| `FAUnance_Logo_Vertical_dashboard_matched.png` | Matched to dashboard color palette |
-| `FAUnance_Logo.jpg` | Original generated logo |
-| `FAUnance_Logo_AI_DashboardMatched.jpg` | Full-width dashboard header image |
+| `FAUnance_Logo_v2_Horizontal_1600px.png` | **PRIMARY** — slide headers, presentation title, UI nav, paper |
+| `FAUnance_Logo_v2_Icon_500px.png` | App icon, favicon, square badge, slide corner watermark |
 
 ---
 
-## FAU Official (`FAU_Official/`)
+## FAU Official & Templates (`FAU_Official/`, `templates/`)
 
 | File | Usage |
 |:---|:---|
-| `FAU_Official_Vector_Logo_2022.svg` | ✅ Preferred — infinitely scalable, paper covers |
-| `FAU_Wordmark_Official_DarkBlue_HighRes.png` | White slide backgrounds |
-| `FAU_Wordmark_White_Transparent.png` | Dark navy slide backgrounds |
-| `FAU_WiSo_Department_Lockup_Transparent.png` | Title slide top-left |
-| `Wi1_FAU_Slide_Header_Lockup_HighRes.png` | Every content slide — top right corner |
-| `Wi1_Chair_Logo_Official_HighRes.png` | Standalone chair badge |
-| `Wi1_Official_Footer_Banner_HighRes.png` | Slide footer attribution bar |
-| `ReWi/FAU_ReWi_H_CMYK_blue.jpg` | Faculty-level horizontal lockup |
-| `WiSo/FAU_FB_WiSo_Q_RGB_blue.svg` | ✅ Official WiSo landscape vector (blue) |
-| `WiSo/FAU_FB_WiSo_H_RGB_blue.svg` | Official WiSo portrait vector (blue) |
-| `WiSo/FAU_FB_WiSo_EN_Q_RGB_black.png` | Official WiSo English landscape PNG |
-| `WiSo/FAU_FB_WiSo_EN_Q_PMS_blue.pdf` | Official WiSo English landscape vector PDF |
-| `WiSo/FAU_FB_WiSo_H_black.jpg` | Official WiSo portrait JPG |
-| `templates/PP-Master-FAU_WiSo_16zu9_v2.pptx` | ✅ Official FAU WiSo 16:9 PowerPoint master (Arial) |
+| `FAU_Official_Vector_Logo_2022.svg` | Official 2022 FAU vector — infinitely scalable (paper, web) |
+| `FAU_Wordmark_White_Transparent.png` | White wordmark for dark navy (`#041E42`) title/closing slides |
+| `Wi1_FAU_Slide_Header_Lockup_HighRes.png` | Official `wi1 \| FAU` chair header lockup |
+| `WiSo/FAU_FB_WiSo_Q_RGB_blue.svg` | Official WiSo landscape vector (blue, light backgrounds) |
+| `WiSo/FAU_FB_WiSo_EN_Q_RGB_black.png` | Official WiSo English landscape PNG (PowerPoint / Google Slides) |
+| `WiSo/FAU_FB_WiSo_EN_Q_PMS_blue.pdf` | Official WiSo English vector PDF (LaTeX / paper) |
+| `templates/PP-Master-FAU_WiSo_16zu9_v2.pptx` | Official FAU WiSo 16:9 PowerPoint master (Arial) |
 
 ---
 

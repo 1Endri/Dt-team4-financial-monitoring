@@ -31,9 +31,9 @@ Template:
 - For FAUnance:
 
 ### #4 Herroelen, Van Dommelen & Demeulemeester (1997)
-- What:
-- Found:
-- For FAUnance:
+- What: Reviews project scheduling models that incorporate discounted cash flows and Net Present Value (NPV). It examines how project activities can be scheduled not only to meet deadlines but also to maximize financial value.
+- Found: Project schedules should consider the timing of cash inflows and outflows, as this significantly affects NPV. A project completed faster is not always financially optimal if an alternative schedule creates higher economic value.
+- For FAUnance: A financial monitoring system should not only report project costs but also support financially optimal decisions by considering the timing of cash inflows and outflows.
 
 ### #5 Görög (2009)
 - What:
@@ -92,14 +92,14 @@ Template:
 ## D — Adoption & business value
 
 ### #15 Davis (1989)
-- What:
-- Found:
-- For FAUnance:
+- What: Introduces and validates the Technology Acceptance Model (TAM), focusing on how perceived usefulness and perceived ease of use influence user adoption of information systems.
+- Found: Perceived usefulness is the strongest predictor of technology usage, while ease of use mainly affects adoption indirectly by increasing perceived usefulness.
+- For FAUnance: Useful for designing dashboards and financial-monitoring tools that users will actually adopt by ensuring they clearly improve decision-making and are easy to use.
 
 ### #16 Umble, Haft & Umble (2003)
-- What:
-- Found:
-- For FAUnance:
+- What: Reviews ERP implementation challenges and identifies critical success factors, implementation steps, and software-selection procedures, supported by a real-world ERP case study.
+- Found: Successful ERP projects depend on clear goals, top-management support, project management, training, data accuracy, and change management; failures are often caused by weak planning and organizational resistance.
+- For FAUnance: Provides guidance for implementing integrated financial-monitoring platforms by emphasizing reliable data, stakeholder buy-in, process alignment, and user training.
 
 ### #17 Brynjolfsson & Hitt (2000)
 - What:

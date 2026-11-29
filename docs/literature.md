@@ -102,11 +102,11 @@ Template:
 - For FAUnance:
 
 ### #17 Brynjolfsson & Hitt (2000)
-- What:
-- Found:
-- For FAUnance:
+- What: Review article summarizing case studies and firm-level econometric studies (mostly the authors' own and co-authors' work) on how IT investment relates to organizational change and productivity; the paper reports these results but does not run new analyses.
+- Found: A substantial part of IT's value depends on complementary organizational changes (new processes, decentralized decision rights, skills, training); IT without them, or with only partial change, can even reduce productivity (MacroMed case; Brynjolfsson, Renshaw & Van Alstyne, 1997). Many benefits are intangible and appear only over longer periods. Evidence reported from the cited studies: IT's measured returns exceed its costs; benefits are 2–8x larger over multi-year horizons than in year one (Brynjolfsson & Hitt, 2000, working paper); $1 of IT capital goes with about $9 of intangible investment (Brynjolfsson & Yang, 1997); and firms combining high IT with decentralization are about 5% more productive (Bresnahan, Brynjolfsson & Hitt, 2000).
+- For FAUnance: The dashboard should be introduced together with process changes. The team must define who reviews an alert, who approves corrective action, and what happens after approval. Training and implementation effort should be included in the business case. Success should be evaluated over several project cycles using both financial outcomes and intangible benefits such as earlier warnings, faster decisions and better source traceability.
 
 ### #18 Jensen & Meckling (1976)
-- What:
-- Found:
-- For FAUnance:
+- What: Theory paper combining agency, property-rights and finance theory to explain firms' ownership structure; it defines agency costs as monitoring costs + bonding costs + residual loss.
+- Found: When managers do not bear the full consequences of their decisions, those decisions may not fully match owners' interests (e.g., perks, less effort, risk-shifting when debt is involved). Investors anticipate this, so the costs fall back on the firm and its owners. Monitoring, reporting, controls and incentives (e.g., audits, budget restrictions, incentive pay, voluntary accounting reports, covenants) can reduce these costs and are worthwhile up to the point where their marginal benefit equals their marginal cost, but they can never completely eliminate them.
+- For FAUnance: Project managers can be viewed as agents who make financial decisions on behalf of senior management. The tool can reduce information asymmetry by making project costs, commitments, margins and forecasts traceable to source records. It supports monitoring through standardized reports, alerts, approval workflows and audit trails. It may also support bonding by requiring responsible users to comment on and approve important financial decisions. However, it should complement existing governance rather than replace managerial controls.

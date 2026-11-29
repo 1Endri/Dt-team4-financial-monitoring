@@ -36,14 +36,14 @@ Template:
 - For FAUnance: A financial monitoring system should not only report project costs but also support financially optimal decisions by considering the timing of cash inflows and outflows.
 
 ### #5 Görög (2009)
-- What:
-- Found:
-- For FAUnance:
+- What: Model-development study using selected earned value indicators to build a contractor cash-flow planning and control model across activities, time periods, and cumulative project performance, illustrated with an example relevant to lump-sum contracts (reviewed via publisher preview).
+- Found: Traditional earned value analysis alone does not fully address contractor cash-flow control; pricing and margin forecasts should consider project costs, cash deficits, and associated financing costs.
+- For FAUnance: Key prior work for indicator design, motivating us to display cost variance, project cash shortages (receipts, payments, and projected negative balances), and forecast margin separately rather than merging them into one metric (as a simpler cash view rather than reproducing the full model formulas, which were not accessible in the preview).
 
 ### #6 Willems & Vanhoucke (2015)
-- What:
-- Found:
-- For FAUnance:
+- What: Classification review of project control and earned value management articles across selected journals, categorizing studies along six dimensions (research problem, contribution, methodology, analysis, validation, and application) to identify trends and research gaps (reviewed via publisher preview).
+- Found: Highlights four future research directions: accounting for project uncertainty, stronger validation with historical data or simulation, integrating time and cost with factors such as quality and sustainability, and developing and validating corrective-action procedures.
+- For FAUnance: Frames our literature positioning (comparing what existing solutions monitor, forecast, validate, and act on) and motivates structured evaluation of our demo—testing calculation agreement, exception handling, and user tasks against current spreadsheets (noting that the review maps research gaps rather than providing empirical evidence for our specific product).
 
 ### #7 Hazır (2015)
 - What: Literature review of analytical models and decision support systems (DSS) for project monitoring and control, focused on Earned Value Analysis.

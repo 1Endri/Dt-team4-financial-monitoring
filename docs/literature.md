@@ -102,11 +102,11 @@ Template:
 - For FAUnance:
 
 ### #17 Brynjolfsson & Hitt (2000)
-- What:
-- Found:
-- For FAUnance:
+- What: Review article summarizing case studies and firm-level econometric studies (mostly the authors' own and co-authors' work) on how IT investment relates to organizational change and productivity; the paper reports these results but does not run new analyses.
+- Found: Most of IT's value comes from complementary organizational changes (new processes, decentralized decision rights, skills, training); IT without them, or with only partial change, can even reduce productivity (MacroMed case; Brynjolfsson, Renshaw & Van Alstyne, 1997). In the cited studies, IT's measured returns exceed its costs, benefits are 2–8x larger over multi-year horizons than in year one (Brynjolfsson & Hitt, 2000, working paper), $1 of IT capital goes with about $9 of hidden intangible investment (Brynjolfsson & Yang, 1997), and firms combining high IT with decentralization are about 5% more productive (Bresnahan, Brynjolfsson & Hitt, 2000).
+- For FAUnance: The tool alone will not create value. Roll it out together with process changes (decision-rights table, intervention policy, user training), budget for implementation effort rather than just software, and evaluate benefits over several project cycles and on intangible gains (earlier warnings, faster and better decisions), not only on short-term cost savings.
 
 ### #18 Jensen & Meckling (1976)
-- What:
-- Found:
-- For FAUnance:
+- What: Theory paper combining agency, property-rights and finance theory to explain firms' ownership structure; it defines agency costs as monitoring costs + bonding costs + residual loss.
+- Found: When managers do not bear the full cost of their decisions, their actions diverge from owners' interests (perks, less effort, risk-shifting when debt is involved). Investors anticipate this, so the costs fall back on the firm and its owners. Monitoring and bonding (audits, budget restrictions, incentive pay, voluntary accounting reports, covenants) reduce agency costs and are worthwhile up to the point where their marginal benefit equals their marginal cost; agency costs can never be fully eliminated.
+- For FAUnance: Project managers act as agents for management, so FAUnance is a low-cost monitoring and bonding mechanism. Traceable numbers, standardized reports and clear decision rights reduce information asymmetry; the tool should reuse existing data to keep monitoring costs low, and should not rely on a single number that agents can steer.

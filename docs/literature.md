@@ -16,19 +16,19 @@ Template:
 ## A — Prior work
 
 ### #1 Christensen (1998)
-- What:
-- Found:
-- For FAUnance:
+- What: Reviews studies on the costs and benefits of Earned Value Management (EVM) in US Department of Defense contracts.
+- Found: EVM typically costs 1% to 2% of total contract value (p. 379). In defense data, cumulative CPI rarely shifts by more than 0.10 after 20% project completion (pp. 377–381), though later work notes this does not always generalize to commercial projects.
+- For FAUnance: Supports our business case: lightweight monitoring overhead is small compared to catching cost overruns early, before performance locks in.
 
 ### #2 Anbari (2003)
-- What:
-- Found:
-- For FAUnance:
+- What: Summarizes core EVM metrics (PV, EV, AC, CPI, SPI) and shows how to extend them to forecast final project cost (EAC) and schedule.
+- Found: Comparing budget to actual spend alone cannot tell whether low spend is real savings or delayed work; tracking Earned Value alongside Planned Value is needed to see true cost performance.
+- For FAUnance: Gives us the standard deterministic formulas for our backend, which we pair with EBITDA (Setyopurnomo et al., 2025) to connect site progress to project profit.
 
 ### #3 Kim, Wells & Duffey (2003)
-- What:
-- Found:
-- For FAUnance:
+- What: Studies what helps or blocks EVM adoption across different organizations, looking at system complexity, team setup, and management support.
+- Found: EVM often fails when reporting creates heavy paperwork, when the work breakdown structure (WBS) does not match real site tasks, or when leadership does not back the process.
+- For FAUnance: Guides our design to keep site data entry lightweight, align WBS packages with actual work on the ground, and focus on practical usability for site teams.
 
 ### #4 Herroelen, Van Dommelen & Demeulemeester (1997)
 - What: Reviews project scheduling models that incorporate discounted cash flows and Net Present Value (NPV). It examines how project activities can be scheduled not only to meet deadlines but also to maximize financial value.

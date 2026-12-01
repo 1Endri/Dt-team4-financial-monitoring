@@ -70,3 +70,40 @@ Project managers regularly monitor budgets, actual costs, committed expenses, fo
 3. **Handle Uncertainty:** Flag data inconsistencies and anomalies rather than making speculative assumptions.
 4. **Enable Human Intervention (HITL):** Require interactive user review before reports or alerts are published.
 5. **Maintain Accountability:** Clearly distinguish autonomous alerts from human-gated financial decisions.
+
+
+
+## Theoretical Foundation & Literature Mapping
+
+The following peer-reviewed literature provides the theoretical, methodological, and architectural foundation for the Intelligent Financial Monitoring artifact:
+
+| Research Section | Academic Role / Section Focus | Selected Paper Reference |
+| :--- | :--- | :--- |
+| **Section 1: Research Methodology** | **Design Science Research (DSR) Framework** | Peffers, K., Tuunanen, T., Rothenberger, M. A., & Chatterjee, S. (2007). *A Design Science Research Methodology for Information Systems Research*. Journal of Management Information Systems, 24(3), 45–77. DOI: `10.2753/MIS0742-1222240302` |
+| **Section 2: Domain Problem** | **Multi-Dimensional Project Control** | Rozenes, S., Vitner, G., & Spraggett, S. (2006). *Project Control: Literature Review*. Project Management Journal, 37(4), 5–14. DOI: `10.1177/875697280603700402` |
+| **Section 3: Data Architecture** | **Data Integration & Warehousing Success** | Wixom, B. H., & Watson, H. J. (2001). *An Empirical Investigation of the Factors Affecting Data Warehousing Success*. MIS Quarterly, 25(1), 17–41. DOI: `10.2307/3250957` |
+| **Section 4: Artifact Design** | **Dashboard Design & Decision Support** | Yigitbasioglu, O. M., & Velcu, O. (2012). *A Review of Dashboards in Performance Management: Implications for Design and Research*. International Journal of Accounting Information Systems, 13(1), 41–59. DOI: `10.1016/j.accinf.2011.08.002` |
+
+---
+
+#### Literature Summaries & Project Implications
+
+#### 1. Peffers et al. (2007) – *Section: DSR Methodology*
+- Develops and validates a six-stage Design Science Research Methodology (DSRM) to guide Information Systems researchers in creating and evaluating IT artifacts.
+- Structures the research lifecycle systematically through problem identification, solution objectives, artifact design, demonstration, evaluation, and communication.
+- Provides our structural roadmap to iteratively develop our financial monitoring tool as a design artifact addressing organizational reporting bottlenecks.
+
+#### 2. Rozenes et al. (2006) – *Section: Multi-Dimensional Project Control*
+- Reviews project control literature and classifies control systems into **one-dimensional** (tracking isolated metrics) versus **multi-dimensional** approaches.
+- Highlights the need to integrate multiple control dimensions—such as cost, schedule, and performance—into a unified project control system rather than monitoring them in isolation.
+- Supports our approach of consolidating multi-source financial and operational project data to monitor budget deviations and margins holistically.
+
+#### 3. Wixom & Watson (2001) – *Section: Data Integration & Warehousing Success*
+- Surveys 111 organizations to investigate factors affecting data warehousing success, finding that **data quality** and **system quality** significantly relate to perceived net benefits.
+- Notes that while implementation factors influence system success, data quality itself is largely shaped by broader organizational and source-system factors.
+- Supports our focus on standardizing inputs and reconciling disparate sources (ERP, spreadsheets, invoices) so project dashboards rely on consistent, high-quality financial data.
+
+#### 4. Yigitbasioglu & Velcu (2012) – *Section: Dashboard Design & Decision Support* *(aligned with `#11` in `docs/literature.md`)*
+- Reviews performance dashboard literature, noting limited empirical consensus on overall dashboard effectiveness while synthesizing concrete **visual and functional design recommendations** alongside a future **research agenda**.
+- Emphasizes pairing universal visual principles (single-screen clarity, high data-ink ratio) with interactive flexibility (graph/table switching and drill-down capabilities) to fit different user tasks and knowledge levels.
+- Informs our artifact design to combine automated exception highlighting with drill-down transparency and human-in-the-loop review before formal financial decisions are made.
